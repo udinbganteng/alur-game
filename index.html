@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alur Utama Cerita Game – Robot Farming</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #111111;
+      --muted: #555555;
+      --border: #e5e5e5;
+      --subtle-bg: #f8f8f8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      padding: 3rem 1.5rem 5rem;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      padding-bottom: 2rem;
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid var(--text);
+    }
+
+    .eyebrow {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    section {
+      padding: 2rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin-bottom: 1.1rem;
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+    }
+
+    .num {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-wrap {
+      margin: 1.5rem 0 2rem;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.95rem;
+    }
+
+    th,
+    td {
+      padding: 0.85rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      font-weight: 600;
+      border-bottom: 1px solid var(--text);
+    }
+
+    td:first-child {
+      font-weight: 600;
+      white-space: nowrap;
+      width: 28%;
+    }
+
+    .callout {
+      margin-top: 2rem;
+      padding: 1.5rem 1.75rem;
+      background-color: var(--subtle-bg);
+      border-left: 2px solid var(--text);
+    }
+
+    .callout-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .callout p {
+      font-size: 0.98rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .callout .closing {
+      font-weight: 600;
+      margin-bottom: 0;
+    }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 2rem 1.25rem 4rem;
+        font-size: 15.5px;
+      }
+
+      h1 {
+        font-size: 1.65rem;
+      }
+
+      td:first-child {
+        white-space: normal;
+      }
+
+      .callout {
+        padding: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="eyebrow">Dokumen Cerita Game</div>
+      <h1>Alur Utama Cerita Game – Robot Farming</h1>
+    </header>
+
+    <section id="bab-1">
+      <h2><span class="num">01</span> Awal Perjalanan: Rasa Penasaran</h2>
+      <p>Di sebuah desa kecil, hiduplah seorang anak yang memiliki rasa penasaran besar terhadap teknologi, khususnya robotika.</p>
+      <p>Sayangnya, desa tempat tinggalnya tidak memiliki fasilitas maupun orang yang bisa mengajarinya tentang teknologi tersebut.</p>
+      <p>Karena ingin mempelajari robotika lebih dalam, dia memutuskan pergi ke kota untuk menuntut ilmu.</p>
+      <p>Selama berada di kota, dia memiliki seorang asisten robot kecil yang selalu menemaninya belajar dan melakukan berbagai aktivitas sehari-hari.</p>
+    </section>
+
+    <section id="bab-2">
+      <h2><span class="num">02</span> Bencana: Desa Diserang Monster</h2>
+      <p>Suatu hari, asisten robotnya menerima kabar terbaru dari desa asal majikannya.</p>
+      <p>Desa tersebut baru saja diserang oleh sekelompok monster.</p>
+      <p>Monster-monster itu menjarah persediaan pangan, hasil panen, dan harta milik warga. Lumbung desa menjadi kosong, ladang rusak, dan persediaan makanan hampir tidak tersisa.</p>
+      <p>Warga desa hanyalah penduduk biasa. Mereka tidak memiliki kemampuan bertarung maupun perlengkapan untuk menghadapi monster.</p>
+      <p>Keadaan semakin buruk karena perjalanan menuju kota sangat berbahaya. Warga yang ingin mencari bantuan harus bepergian secara sembunyi-sembunyi untuk menghindari monster yang berkeliaran di sepanjang perjalanan.</p>
+      <p>Akibatnya, bantuan tidak bisa datang dengan cepat. Desa mulai mengalami krisis pangan.</p>
+    </section>
+
+    <section id="bab-3">
+      <h2><span class="num">03</span> Kepulangan: Bantuan dari Kota</h2>
+      <p>Setelah menerima kabar mengenai desanya, tokoh utama memutuskan untuk segera pulang. Dia tidak ingin membiarkan warga desanya menghadapi bencana tersebut sendirian.</p>
+      <p>Dengan bantuan pihak militer di kota, dia berhasil membawa beberapa pasukan untuk ikut menuju desa.</p>
+      <p>Setibanya di desa, pasukan militer segera melakukan operasi pembersihan terhadap monster-monster yang masih mengancam permukiman.</p>
+      <p>Setelah berhasil mengamankan wilayah desa, pasukan militer memutuskan untuk menetap di sana guna menjaga keamanan dan mengantisipasi serangan monster berikutnya.</p>
+      <p>Namun, kedatangan mereka tidak serta-merta menyelesaikan seluruh permasalahan desa.</p>
+    </section>
+
+    <section id="bab-4">
+      <h2><span class="num">04</span> Masalah Baru: Desa Kehilangan Tenaga Kerja</h2>
+      <p>Setelah keadaan mulai aman, tokoh utama melihat kondisi desanya dengan lebih jelas.</p>
+      <p>Banyak warga yang menjadi korban serangan monster. Di antara mereka terdapat para petani yang selama ini menjadi tulang punggung produksi pangan desa.</p>
+      <p>Ladang-ladang terbengkalai karena kekurangan tenaga kerja. Persediaan makanan yang dijarah monster juga belum bisa digantikan dalam waktu singkat.</p>
+      <p>Meskipun pasukan militer sudah menetap untuk menjaga keamanan, mereka tidak bisa sepenuhnya menggantikan pekerjaan para petani.</p>
+      <p>Tokoh utama menyadari bahwa desa membutuhkan solusi untuk mengembalikan kegiatan pertanian.</p>
+      <p>Sayangnya, dia sendiri belum memiliki kemampuan bertarung yang cukup untuk menghadapi monster secara langsung. Selama berada di kota, waktunya lebih banyak dihabiskan untuk mempelajari robotika daripada seni bela diri berpedang.</p>
+      <p>Namun, dia tidak ingin hanya berdiam diri.</p>
+      <p>Dia mulai memikirkan cara memanfaatkan ilmu robotika yang selama ini dipelajarinya untuk membantu desanya.</p>
+    </section>
+
+    <section id="bab-5">
+      <h2><span class="num">05</span> Inovasi Darurat: Menciptakan Robot Petani</h2>
+      <p>Dengan keterbatasan sumber daya dan waktu, tokoh utama memutuskan untuk membuat sebuah robot yang dapat membantu pekerjaan pertanian.</p>
+      <p>Robot tersebut menjadi ciptaan pertamanya yang benar-benar ditujukan untuk kebutuhan desa.</p>
+      <p>Tujuannya sederhana: menggantikan sebagian pekerjaan para petani yang telah menjadi korban serangan monster, sehingga produksi pangan bisa kembali berjalan meskipun jumlah tenaga kerja manusia berkurang.</p>
+      <p>Namun, karena dibuat dalam keadaan darurat dan merupakan teknologi eksperimental pertamanya, robot tersebut belum memiliki sistem kecerdasan mandiri.</p>
+      <p>Robot hanya dapat menjalankan instruksi yang diberikan kepadanya melalui kode pemrograman.</p>
+      <p>Tokoh utama harus menuliskan perintah secara manual agar robot bisa bergerak, mengolah tanah, menanam benih, dan melakukan pekerjaan pertanian lainnya.</p>
+      <p>Di sinilah asisten robot kecilnya membantu memberikan panduan pemrograman.</p>
+    </section>
+
+    <section id="bab-6">
+      <h2><span class="num">06</span> Awal Permainan: Belajar Mengendalikan Robot</h2>
+      <p>Untuk mengoperasikan Robot Petani, tokoh utama harus mempelajari cara menulis instruksi pemrograman dengan benar.</p>
+      <p>Asisten robot kecilnya kemudian mengambil peran sebagai pembimbing yang mengajarkan dasar-dasar coding secara bertahap.</p>
+      <p>Pemain berperan sebagai tokoh utama dan akan belajar mengendalikan robot melalui berbagai tantangan pemrograman.</p>
+      <p>Awalnya, pemain hanya mempelajari perintah sederhana seperti bergerak, mengambil benih, dan menanam.</p>
+      <p>Seiring perkembangan permainan, pemain akan menghadapi pekerjaan yang semakin kompleks sehingga membutuhkan pemahaman tentang perulangan, percabangan, dan fungsi.</p>
+      <p>Sementara itu, tokoh utama juga mulai menyadari bahwa kemampuan robotika saja tidak cukup untuk melindungi dirinya.</p>
+      <p>Dengan adanya pasukan militer yang menjaga desa, dia memiliki kesempatan untuk mulai berlatih seni bela diri berpedang agar suatu saat mampu menghadapi monster secara langsung.</p>
+    </section>
+
+    <section id="bab-7">
+      <h2><span class="num">07</span> Fondasi Perkembangan Cerita</h2>
+      <p>Cerita memiliki dua jalur perkembangan yang berjalan berdampingan:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Aspek</th>
+              <th>Perkembangan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Robotika</td>
+              <td>MC mengembangkan kemampuan coding untuk mengoperasikan dan meningkatkan efisiensi Robot Petani.</td>
+            </tr>
+            <tr>
+              <td>Pertanian</td>
+              <td>Desa perlahan memulihkan produksi pangan dan mengatasi kekurangan tenaga kerja.</td>
+            </tr>
+            <tr>
+              <td>Bela diri</td>
+              <td>MC mulai berlatih pedang untuk meningkatkan kemampuan melindungi dirinya.</td>
+            </tr>
+            <tr>
+              <td>Pertahanan</td>
+              <td>Pasukan militer bertanggung jawab menjaga desa dari serangan monster.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <div class="callout-label">Inti Cerita</div>
+        <p>Seorang anak yang awalnya hanya memiliki rasa penasaran terhadap robotika harus menghadapi kenyataan bahwa desanya sedang mengalami kehancuran. Dengan ilmu yang dimilikinya, dia berusaha membantu membangun kembali desa melalui teknologi. Di tengah ancaman monster dan keterbatasan dirinya, dia memulai perjalanan baru untuk mengembangkan kemampuan robotika sekaligus belajar melindungi dirinya sendiri.</p>
+        <p class="closing">Perjalanan seorang anak yang menggunakan ilmu pengetahuan untuk membangun kembali tempat asalnya.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>Robot Farming</span>
+      <span>Alur Utama Cerita</span>
+    </footer>
+  </main>
+</body>
+</html>
